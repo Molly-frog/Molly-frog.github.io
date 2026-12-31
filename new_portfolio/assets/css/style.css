@@ -5,11 +5,11 @@
 }
 
 body {
-    background-image: var(--body-img);
+    margin: 0;
     font-family: 'Futura', sans-seri;
     background-size: 150px;
+    background-image: var(--body-img);
     color: var(--text-color);
-    margin: 0 auto;
 }
 
 * {
@@ -17,8 +17,8 @@ body {
 }
 
 #container {
-    margin: 0px;
     max-width: 900px;
+    margin: 0 auto;
 }
 
 #header {
