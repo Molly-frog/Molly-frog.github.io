@@ -21,7 +21,7 @@
 
 body {
     margin: 0;
-    font-family: 'Futura', sans-seri;
+    font-family: 'Futura', sans-serif;
     background-size: 150px;
     background-image: var(--body-img);
     color: var(--text-color);
@@ -87,6 +87,7 @@ section {
 main {
     flex: 1;
     order: 2;
+    min-width: 0;
 }
 
 main a {
@@ -164,15 +165,18 @@ section:hover, footer:hover, aside:hover, #navbar:hover {
     background: none;
     padding: 0; 
     border: none;
-    overflow-x: auto;
-    max-width: 100%;
+    display: flex;
+    overflow: hidden;
+    width: 100%;
 }
 
 .group {
     display: flex;
-    justify-content: space-between;
     align-items: center;
-    /*animation: slide 5s infinite linear;*/
+    gap: 1em;
+    padding-right: 1em;
+    flex-shrink: 0;
+    animation: slide 15s infinite linear;
 }
 
 .group img {
@@ -205,7 +209,7 @@ li::before {
 }
 
 @media only screen and (max-width: 850px) {
-    #flex {
+    .flex {
         flex-wrap: wrap;
     }
 
