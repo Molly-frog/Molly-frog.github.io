@@ -116,6 +116,15 @@ section:hover, footer:hover, aside:hover, #navbar:hover {
     border-color: var(--color-hover);
 }
 
+.darkmode ::selection {
+  background: rgba(85, 44, 138, 0.5);
+}
+
+::selection {
+  background: rgb(255, 239, 180, 0.5);
+}
+
+
 .box { 
     background-color: var(--body-color);
     padding: 10px;
