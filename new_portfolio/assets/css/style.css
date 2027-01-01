@@ -105,7 +105,7 @@ footer {
     display: flex;
     background-color: var(--body-color);
     width: 100%;
-    height: 40px;
+    height: 50px;
     margin-top: 10px;
     justify-content: center;
     align-items: center;
@@ -158,6 +158,30 @@ section:hover, footer:hover, aside:hover, #navbar:hover {
 
 .darkmode #modeToggle svg:last-child {
     display: block;
+}
+
+.carousel {
+    background: none;
+    padding: 0; 
+    border: none;
+    overflow-x: auto;
+    max-width: 100%;
+}
+
+.group {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /*animation: slide 5s infinite linear;*/
+}
+
+.group img {
+    height: 70px;
+}
+
+@keyframes slide {
+    from {transform: translateX(0);}
+    to {transform: translateX(-100%);}
 }
 
 ul {
