@@ -5,7 +5,18 @@
     --body-color: #b4e6fb;
     --color-hover: #ffefb4;
     --border-color: #f6f6f6;
-    --border: 3px;
+    --border-round: 3px;
+    --border-size: 3px;
+}
+
+.darkmode {
+    --body-img: url('../images/darkBackground.jpg');
+    --header-img: url('../images/header.svg');
+    --text-color: #f6f6f6;
+    --body-color: #373737;
+    --color-hover: #f6f6f6;
+    --border-color: #000000;
+    --border-round: 1px;
 }
 
 body {
@@ -44,7 +55,7 @@ body {
     align-items: center;
     justify-content: space-between;
     padding: 1vw;
-    border-bottom: var(--border) solid var(--border-color);
+    border-bottom: var(--border-size) solid var(--border-color);
 }
 
 #navbar a, aside a {
@@ -70,8 +81,8 @@ section {
     padding: 20px;
     margin-top: 20px;
     flex: 1;
-    border: var(--border) solid var(--border-color);
-    border-radius: var(--border);
+    border: var(--border-size) solid var(--border-color);
+    border-radius: var(--border-round);
 }
 main {
     flex: 1;
@@ -98,7 +109,7 @@ footer {
     margin-top: 10px;
     justify-content: center;
     align-items: center;
-    border-top: var(--border) solid var(--border-color);
+    border-top: var(--border-size) solid var(--border-color);
 }
 
 section:hover, footer:hover, aside:hover, #navbar:hover {
@@ -109,8 +120,35 @@ section:hover, footer:hover, aside:hover, #navbar:hover {
     background-color: var(--body-color);
     padding: 10px;
     margin-top: 25px;
-    border: var(--border) dotted var(--border-color);
-    border-radius: var(--border);
+    border: var(--border-size) dotted var(--border-color);
+    border-radius: var(--border-round);
+}
+
+#modeToggle {
+    display: flex;
+    height: 30px;
+    width: 30px;
+    padding: 0;
+    border: var(--border-size) solid var(--border-color);
+    border-radius: 50%;
+    background-color: var(--border-color);
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    top: 20px;
+    right: 20px;
+}
+
+#modeToggle svg:last-child {
+    display: none;
+}
+
+.darkmode #modeToggle svg:first-child {
+    display: none;
+}
+
+.darkmode #modeToggle svg:last-child {
+    display: block;
 }
 
 ul {
