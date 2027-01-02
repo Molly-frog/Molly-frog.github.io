@@ -1,4 +1,4 @@
-:root{
+:root {
     --body-img: url('../images/lightBackground.jpg');
     --header-img: url('../images/header.svg');
     --text-color: #373737;
@@ -58,7 +58,8 @@ body {
     border-bottom: var(--border-size) solid var(--border-color);
 }
 
-#navbar a, aside a {
+#navbar a,
+aside a {
     color: var(--text-color);
 }
 
@@ -73,7 +74,7 @@ aside section {
 aside .title {
     font-weight: bold;
     font-size: 1.2em;
- 
+
 }
 
 section {
@@ -84,6 +85,15 @@ section {
     border: var(--border-size) solid var(--border-color);
     border-radius: var(--border-round);
 }
+
+.clearSection {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    background: none;
+}
+
 main {
     flex: 1;
     order: 2;
@@ -113,20 +123,23 @@ footer {
     border-top: var(--border-size) solid var(--border-color);
 }
 
-section:hover, footer:hover, aside:hover, #navbar:hover {
+section:hover,
+footer:hover,
+aside:hover,
+#navbar:hover {
     border-color: var(--color-hover);
 }
 
 .darkmode ::selection {
-  background: rgba(85, 44, 138, 0.5);
+    background: rgba(85, 44, 138, 0.5);
 }
 
 ::selection {
-  background: rgb(255, 239, 180, 0.5);
+    background: rgb(255, 239, 180, 0.5);
 }
 
 
-.box { 
+.box {
     background-color: var(--body-color);
     padding: 10px;
     margin-top: 25px;
@@ -162,46 +175,43 @@ section:hover, footer:hover, aside:hover, #navbar:hover {
 }
 
 #textToggle {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    position: fixed;
-    right: 60px;
-    top: 20px;
-    height: 30px;
-    width: 30px;
-    padding: 5px;
-    border: var(--border-size) solid var(--border-color);
-    border-radius: 50%;
-    background-color: var(--border-color);
+    border: none;
+    background: none;
 }
 
-.slideReappear {
-    animation: slideLeftAndReturn 2.5s ease-in-out forwards;
+#textToggle img {
+    height: 100px;
 }
 
-@keyframes slideLeftAndReturn {
+.slideFade {
+    animation: slideLeftFadeCenter 6s ease-in-out forwards;
+}
+
+@keyframes slideLeftFadeCenter {
     0% {
         transform: translateX(0);
         opacity: 1;
     }
-    45% {
+
+    50% {
         transform: translateX(-100vw);
         opacity: 0;
     }
-    50% {
-        transform: translateX(100vw);
-        opacity: 0;
-    }
-    100% {
+
+    55% {
         transform: translateX(0);
         opacity: 0;
+    }
+
+    100% {
+        transform: translateX(0);
+        opacity: 1;
     }
 }
 
 .carousel {
     background: none;
-    padding: 0; 
+    padding: 0;
     border: none;
     display: flex;
     overflow: hidden;
@@ -222,8 +232,13 @@ section:hover, footer:hover, aside:hover, #navbar:hover {
 }
 
 @keyframes slide {
-    from {transform: translateX(0);}
-    to {transform: translateX(-100%);}
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-100%);
+    }
 }
 
 ul {
@@ -240,7 +255,7 @@ li {
 
 li::before {
     content: "\2605";
-    position:absolute;
+    position: absolute;
     left: 0;
     font-size: 1.3em;
     top: -0.2em;
@@ -251,7 +266,7 @@ li::before {
         flex-wrap: wrap;
     }
 
-    aside { 
+    aside {
         width: 25%;
     }
 
@@ -264,6 +279,6 @@ li::before {
     }
 
     #navbar ul {
-        flex-wrap:  wrap;
+        flex-wrap: wrap;
     }
 }

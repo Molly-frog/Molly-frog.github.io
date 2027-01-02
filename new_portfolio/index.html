@@ -1,130 +1,165 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <meta content="Molly Horner's portfolio" name="description" />
-        <title>St4rdumb</title>
-        <link rel="stylesheet" href="assets/css/style.css"/>
-            <script src="assets/js/validate.js" defer></script>
-    </head>
-    <body>
-        <div>
-            <button id="modeToggle"> <!--first is dark-->
-                <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="308" zoomAndPan="magnify" viewBox="0 0 230.87999 219.75" height="293" preserveAspectRatio="xMidYMid meet" version="1.0"><defs><clipPath id="0124d51c61"><path d="M 0.0703125 0 L 230 0 L 230 219 L 0.0703125 219 Z M 0.0703125 0 " clip-rule="nonzero"/></clipPath></defs><g clip-path="url(#0124d51c61)"><path fill="#010101" d="M 225.671875 94.996094 L 179.207031 140.285156 L 190.167969 204.226562 C 190.960938 208.785156 189.078125 213.386719 185.339844 216.097656 C 183.230469 217.636719 180.71875 218.414062 178.210938 218.414062 C 176.269531 218.414062 174.339844 217.953125 172.558594 217.019531 L 115.132812 186.832031 L 57.710938 217.019531 C 53.613281 219.183594 48.664062 218.816406 44.917969 216.097656 C 41.179688 213.378906 39.3125 208.785156 40.089844 204.226562 L 51.066406 140.285156 L 4.597656 94.996094 C 1.289062 91.769531 0.101562 86.941406 1.53125 82.554688 C 2.960938 78.164062 6.753906 74.960938 11.328125 74.292969 L 75.535156 64.964844 L 104.246094 6.785156 C 106.28125 2.636719 110.503906 0.0195312 115.125 0.0195312 C 119.75 0.0195312 123.96875 2.636719 126.015625 6.785156 L 154.726562 64.964844 L 218.933594 74.292969 C 223.507812 74.960938 227.304688 78.164062 228.734375 82.554688 C 230.164062 86.941406 228.960938 91.769531 225.664062 94.996094 Z M 225.671875 94.996094 " fill-opacity="1" fill-rule="nonzero"/></g></svg>                    
-                <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="308" zoomAndPan="magnify" viewBox="0 0 230.87999 219.75" height="293" preserveAspectRatio="xMidYMid meet" version="1.0"><defs><clipPath id="da2dc98619"><path d="M 0.0703125 0 L 230 0 L 230 219 L 0.0703125 219 Z M 0.0703125 0 " clip-rule="nonzero"/></clipPath></defs><g clip-path="url(#da2dc98619)"><path fill="#fbca41" d="M 225.535156 95.136719 L 179.097656 140.492188 L 190.054688 204.53125 C 190.84375 209.097656 188.960938 213.703125 185.226562 216.421875 C 183.117188 217.964844 180.609375 218.742188 178.101562 218.742188 C 176.160156 218.742188 174.234375 218.277344 172.453125 217.34375 L 115.0625 187.109375 L 57.675781 217.34375 C 53.582031 219.507812 48.632812 219.144531 44.890625 216.421875 C 41.15625 213.699219 39.289062 209.097656 40.0625 204.53125 L 51.035156 140.492188 L 4.597656 95.136719 C 1.285156 91.910156 0.101562 87.074219 1.527344 82.675781 C 2.957031 78.28125 6.75 75.074219 11.320312 74.40625 L 75.488281 65.0625 L 104.183594 6.792969 C 106.21875 2.640625 110.4375 0.0195312 115.054688 0.0195312 C 119.675781 0.0195312 123.894531 2.640625 125.941406 6.792969 L 154.632812 65.0625 L 218.800781 74.40625 C 223.371094 75.074219 227.164062 78.28125 228.59375 82.675781 C 230.023438 87.074219 228.820312 91.910156 225.523438 95.136719 Z M 225.535156 95.136719 " fill-opacity="1" fill-rule="nonzero"/></g></svg>
-            </button>
 
-            <button id="textToggle">
-                <img src="assets/images/darkmode.svg" alt="Cloud 1">
-            </button>
-        </div>
-        <div id="container">
-            <div id="header"></div>
-            <nav id="navbar" style="margin-bottom: 10px;">
-                <div><a href="index.html">Molly's Island In Da Sky</a></div>
-                <div><a href="abtme.html">Abt Me</a></div>
-                <div><a href="experience.html">Experience</a></div>
-                <div><a href="blog.html">Blog</a></div>
-                <div><a href="contact.html">Contact</a></div>
-            </nav>
-            <div class="flex">
-                <aside id="leftSidebar" style="margin-right: 10px;">
-                    <section style="margin-top: 0;">
-                        <nav>
-                            <div class="title">Navigation</div>
-                            <ul>
-                                <li><a href="index.html">Home</a></li>
-                                <li><a href="abtme.html">About Me</a></li>
-                                <li><a href="experience.html">Experience</a></li>
-                                <li><a href="blog.html">Blog</a></li>
-                                <li><a href="contact.html">Contact</a></li>
-                            </ul>
-                        </nav>
-                    </section>
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta content="Molly Horner's portfolio" name="description" />
+    <title>St4rdumb</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script src="assets/js/validate.js" defer></script>
+</head>
 
-                    <section>
-                        <div>Github Links</div>
-                    </section>
+<body>
+    <div>
+        <button id="modeToggle"> <!--first is dark-->
+            <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="308"
+                zoomAndPan="magnify" viewBox="0 0 230.87999 219.75" height="293" preserveAspectRatio="xMidYMid meet"
+                version="1.0">
+                <defs>
+                    <clipPath id="0124d51c61">
+                        <path d="M 0.0703125 0 L 230 0 L 230 219 L 0.0703125 219 Z M 0.0703125 0 "
+                            clip-rule="nonzero" />
+                    </clipPath>
+                </defs>
+                <g clip-path="url(#0124d51c61)">
+                    <path fill="#010101"
+                        d="M 225.671875 94.996094 L 179.207031 140.285156 L 190.167969 204.226562 C 190.960938 208.785156 189.078125 213.386719 185.339844 216.097656 C 183.230469 217.636719 180.71875 218.414062 178.210938 218.414062 C 176.269531 218.414062 174.339844 217.953125 172.558594 217.019531 L 115.132812 186.832031 L 57.710938 217.019531 C 53.613281 219.183594 48.664062 218.816406 44.917969 216.097656 C 41.179688 213.378906 39.3125 208.785156 40.089844 204.226562 L 51.066406 140.285156 L 4.597656 94.996094 C 1.289062 91.769531 0.101562 86.941406 1.53125 82.554688 C 2.960938 78.164062 6.753906 74.960938 11.328125 74.292969 L 75.535156 64.964844 L 104.246094 6.785156 C 106.28125 2.636719 110.503906 0.0195312 115.125 0.0195312 C 119.75 0.0195312 123.96875 2.636719 126.015625 6.785156 L 154.726562 64.964844 L 218.933594 74.292969 C 223.507812 74.960938 227.304688 78.164062 228.734375 82.554688 C 230.164062 86.941406 228.960938 91.769531 225.664062 94.996094 Z M 225.671875 94.996094 "
+                        fill-opacity="1" fill-rule="nonzero" />
+                </g>
+            </svg>
+            <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="308"
+                zoomAndPan="magnify" viewBox="0 0 230.87999 219.75" height="293" preserveAspectRatio="xMidYMid meet"
+                version="1.0">
+                <defs>
+                    <clipPath id="da2dc98619">
+                        <path d="M 0.0703125 0 L 230 0 L 230 219 L 0.0703125 219 Z M 0.0703125 0 "
+                            clip-rule="nonzero" />
+                    </clipPath>
+                </defs>
+                <g clip-path="url(#da2dc98619)">
+                    <path fill="#fbca41"
+                        d="M 225.535156 95.136719 L 179.097656 140.492188 L 190.054688 204.53125 C 190.84375 209.097656 188.960938 213.703125 185.226562 216.421875 C 183.117188 217.964844 180.609375 218.742188 178.101562 218.742188 C 176.160156 218.742188 174.234375 218.277344 172.453125 217.34375 L 115.0625 187.109375 L 57.675781 217.34375 C 53.582031 219.507812 48.632812 219.144531 44.890625 216.421875 C 41.15625 213.699219 39.289062 209.097656 40.0625 204.53125 L 51.035156 140.492188 L 4.597656 95.136719 C 1.285156 91.910156 0.101562 87.074219 1.527344 82.675781 C 2.957031 78.28125 6.75 75.074219 11.320312 74.40625 L 75.488281 65.0625 L 104.183594 6.792969 C 106.21875 2.640625 110.4375 0.0195312 115.054688 0.0195312 C 119.675781 0.0195312 123.894531 2.640625 125.941406 6.792969 L 154.632812 65.0625 L 218.800781 74.40625 C 223.371094 75.074219 227.164062 78.28125 228.59375 82.675781 C 230.023438 87.074219 228.820312 91.910156 225.523438 95.136719 Z M 225.535156 95.136719 "
+                        fill-opacity="1" fill-rule="nonzero" />
+                </g>
+            </svg>
+        </button>
+    </div>
 
-                    <section>
-                        <div>Status: Confused :D</div>
-                    </section>
-
-                    <section style="padding-bottom: 0;">
-                        <div class="title">To Do</div>
+    <div id="container">
+        <div id="header"></div>
+        <nav id="navbar" style="margin-bottom: 10px;">
+            <div><a href="index.html">Molly's Island In Da Sky</a></div>
+            <div><a href="abtme.html">Abt Me</a></div>
+            <div><a href="experience.html">Experience</a></div>
+            <div><a href="blog.html">Blog</a></div>
+            <div><a href="contact.html">Contact</a></div>
+        </nav>
+        <div class="flex">
+            <aside id="leftSidebar" style="margin-right: 10px;">
+                <section style="margin-top: 0;">
+                    <nav>
+                        <div class="title">Navigation</div>
                         <ul>
-                            <li>Add Infomation</li>
-                            <li>Add the About me page</li>
-                            <li>Add the Experience page</li>
-                            <li>Add the Blog page</li>
-                            <li>Add the Contact page</li>
-                            <li>Redo my resume</li>
-                            <li>Finish my science fair project</li>
-                            <li>Find tags</li>
-                            <li>Make buttons</li>
-                            <li>Relearn Javascript</li>
-                            <li>Figure out if I like the font size on the side bar</li>
-                            <li>Find star imgs</li>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="abtme.html">About Me</a></li>
+                            <li><a href="experience.html">Experience</a></li>
+                            <li><a href="blog.html">Blog</a></li>
+                            <li><a href="contact.html">Contact</a></li>
                         </ul>
-                    </section>
-                </aside>
-                <main>
-                    <section style="margin: 0;">
-                        <div class="box" style="margin-top: 0;">
-                            <h3>Welcome to my website!</h3>
-                            <p>Here's a note about my website...</p>
-                            <br>
-                            <br>
-                            <br>
-                        </div>
+                    </nav>
+                </section>
 
-                        <div class="box">
-                            <h3>About Me</h3>
-                            <p>Here's a little bit about me</p>
-                            <br>
-                            <br>
-                            <p>Heres a link to learn <a href="abtme.html">more!</a></p>
-                        </div>
-                    </section>
+                <section>
+                    <div>Github Links</div>
+                </section>
 
-                    <section class="carousel">
-                        <div class="group">
-                            <img src="assets/images/blinkies-buttons/awesomeStamp.gif" alt="Aswesome Sauce" style="padding: 0;">
-                            <img src="assets/images/blinkies-buttons/ghibliStamp.svg" alt="ghibliStamp">
-                            <img src="assets/images/blinkies-buttons/blueberryStamp.svg" alt="blueberryStamp">
-                            <img src="assets/images/blinkies-buttons/handStamp.svg" alt="handStamp">
-                            <img src="assets/images/blinkies-buttons/houseStamp.svg" alt="houseStamp"> 
-                            <img src="assets/images/blinkies-buttons/idiotStamp.svg" alt="idiotStamp"> 
-                            <img src="assets/images/blinkies-buttons/lemonStamp.svg" alt="lemonStamp"> 
-                            <img src="assets/images/blinkies-buttons/lovestarsStamp.gif" alt="lovestarsStamp">
-                            <img src="assets/images/blinkies-buttons/missingStamp.svg" alt="missingStamp">
-                        </div>
+                <section>
+                    <div>Status: Confused :D</div>
+                </section>
 
-                        <div class="group">
-                            <img src="assets/images/blinkies-buttons/awesomeStamp.gif" alt="Aswesome Sauce" style="padding: 0;">
-                            <img src="assets/images/blinkies-buttons/ghibliStamp.svg" alt="ghibliStamp">
-                            <img src="assets/images/blinkies-buttons/blueberryStamp.svg" alt="blueberryStamp">
-                            <img src="assets/images/blinkies-buttons/handStamp.svg" alt="handStamp">
-                            <img src="assets/images/blinkies-buttons/houseStamp.svg" alt="houseStamp"> 
-                            <img src="assets/images/blinkies-buttons/idiotStamp.svg" alt="idiotStamp"> 
-                            <img src="assets/images/blinkies-buttons/lemonStamp.svg" alt="lemonStamp"> 
-                            <img src="assets/images/blinkies-buttons/lovestarsStamp.gif" alt="lovestarsStamp">
-                            <img src="assets/images/blinkies-buttons/missingStamp.svg" alt="missingStamp">
-                        </div>
-                    </section>
-                    
-                    <section>
-                        <div class="box" style="margin-top: 0;">
-                            <h3>Idk what is going here....</h3>
-                            <p>Maybe sneak peak of past projects? Current projects?</p>
-                        </div>
-                    </section>
-                </main>
-            </div>
+                <section style="padding-bottom: 0;">
+                    <div class="title">To Do</div>
+                    <ul>
+                        <li>Add Infomation</li>
+                        <li>Add the About me page</li>
+                        <li>Add the Experience page</li>
+                        <li>Add the Blog page</li>
+                        <li>Add the Contact page</li>
+                        <li>Redo my resume</li>
+                        <li>Finish my science fair project</li>
+                        <li>Find tags</li>
+                        <li>Make buttons</li>
+                        <li>Relearn Javascript</li>
+                        <li>Figure out if I like the font size on the side bar</li>
+                        <li>Find star imgs</li>
+                    </ul>
+                </section>
+
+                <section class="clearSection">
+                    <button id="textToggle">
+                        <img src="assets/images/could1.svg" alt="Could One Option">
+                    </button>
+                </section>
+            </aside>
+            <main>
+                <section style="margin: 0;">
+                    <div class="box" style="margin-top: 0;">
+                        <h3>Welcome to my website!</h3>
+                        <p>Here's a note about my website...</p>
+                        <br>
+                        <br>
+                        <br>
+                    </div>
+
+                    <div class="box">
+                        <h3>About Me</h3>
+                        <p>Here's a little bit about me</p>
+                        <br>
+                        <br>
+                        <p>Heres a link to learn <a href="abtme.html">more!</a></p>
+                    </div>
+                </section>
+
+                <section class="carousel">
+                    <div class="group">
+                        <img src="assets/images/blinkies-buttons/awesomeStamp.gif" alt="Aswesome Sauce"
+                            style="padding: 0;">
+                        <img src="assets/images/blinkies-buttons/ghibliStamp.svg" alt="ghibliStamp">
+                        <img src="assets/images/blinkies-buttons/blueberryStamp.svg" alt="blueberryStamp">
+                        <img src="assets/images/blinkies-buttons/handStamp.svg" alt="handStamp">
+                        <img src="assets/images/blinkies-buttons/houseStamp.svg" alt="houseStamp">
+                        <img src="assets/images/blinkies-buttons/idiotStamp.svg" alt="idiotStamp">
+                        <img src="assets/images/blinkies-buttons/lemonStamp.svg" alt="lemonStamp">
+                        <img src="assets/images/blinkies-buttons/lovestarsStamp.gif" alt="lovestarsStamp">
+                        <img src="assets/images/blinkies-buttons/missingStamp.svg" alt="missingStamp">
+                    </div>
+
+                    <div class="group">
+                        <img src="assets/images/blinkies-buttons/awesomeStamp.gif" alt="Aswesome Sauce"
+                            style="padding: 0;">
+                        <img src="assets/images/blinkies-buttons/ghibliStamp.svg" alt="ghibliStamp">
+                        <img src="assets/images/blinkies-buttons/blueberryStamp.svg" alt="blueberryStamp">
+                        <img src="assets/images/blinkies-buttons/handStamp.svg" alt="handStamp">
+                        <img src="assets/images/blinkies-buttons/houseStamp.svg" alt="houseStamp">
+                        <img src="assets/images/blinkies-buttons/idiotStamp.svg" alt="idiotStamp">
+                        <img src="assets/images/blinkies-buttons/lemonStamp.svg" alt="lemonStamp">
+                        <img src="assets/images/blinkies-buttons/lovestarsStamp.gif" alt="lovestarsStamp">
+                        <img src="assets/images/blinkies-buttons/missingStamp.svg" alt="missingStamp">
+                    </div>
+                </section>
+
+                <section>
+                    <div class="box" style="margin-top: 0;">
+                        <h3>Idk what is going here....</h3>
+                        <p>Maybe sneak peak of past projects? Current projects?</p>
+                    </div>
+                </section>
+            </main>
         </div>
+    </div>
 
-       <!-- <section class="carousel">
+    <!-- <section class="carousel">
             <div class="group">
                 <img src="assets/images/blinkies-buttons/ponyBlinkie.gif" alt="Aswesome Sauce" style="padding: 0;">
                 <img src="assets/images/blinkies-buttons/sillyBlinkie.gif" alt="ghibliStamp">
@@ -142,6 +177,7 @@
             </div>
         </section> -->
 
-        <footer id="footer">Created by Molly Horner :D</footer>
-    </body>
+    <footer id="footer">Created by Molly Horner :D</footer>
+</body>
+
 </html>
