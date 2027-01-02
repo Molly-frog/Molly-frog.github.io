@@ -136,17 +136,17 @@ section:hover, footer:hover, aside:hover, #navbar:hover {
 
 #modeToggle {
     display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    right: 20px;
+    top: 20px;
     height: 30px;
     width: 30px;
     padding: 0;
     border: var(--border-size) solid var(--border-color);
     border-radius: 50%;
     background-color: var(--border-color);
-    justify-content: center;
-    align-items: center;
-    position: fixed;
-    top: 20px;
-    right: 20px;
 }
 
 #modeToggle svg:last-child {
@@ -159,6 +159,44 @@ section:hover, footer:hover, aside:hover, #navbar:hover {
 
 .darkmode #modeToggle svg:last-child {
     display: block;
+}
+
+#textToggle {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    right: 60px;
+    top: 20px;
+    height: 30px;
+    width: 30px;
+    padding: 5px;
+    border: var(--border-size) solid var(--border-color);
+    border-radius: 50%;
+    background-color: var(--border-color);
+}
+
+.slideReappear {
+    animation: slideLeftAndReturn 2.5s ease-in-out forwards;
+}
+
+@keyframes slideLeftAndReturn {
+    0% {
+        transform: translateX(0);
+        opacity: 1;
+    }
+    45% {
+        transform: translateX(-100vw);
+        opacity: 0;
+    }
+    50% {
+        transform: translateX(100vw);
+        opacity: 0;
+    }
+    100% {
+        transform: translateX(0);
+        opacity: 0;
+    }
 }
 
 .carousel {
