@@ -74,7 +74,11 @@ aside section {
 aside .title {
     font-weight: bold;
     font-size: 1.2em;
-
+    background-color: aqua;
+    padding: 5px;
+    border-radius: var(--border-round);
+    border: 2px dotted var(--border-color);
+    border-bottom: none;
 }
 
 section {
@@ -137,7 +141,6 @@ aside:hover,
 ::selection {
     background: rgb(255, 239, 180, 0.5);
 }
-
 
 .box {
     background-color: var(--body-color);
@@ -224,7 +227,7 @@ aside:hover,
     gap: 1em;
     padding-right: 1em;
     flex-shrink: 0;
-    animation: slide 15s infinite linear;
+    animation: slide 10s infinite linear;
 }
 
 .group img {
